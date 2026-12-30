@@ -1,0 +1,17 @@
+{
+  "name": "Plano MAP · Técnico do Banco Central",
+  "short_name": "Plano MAP",
+  "description": "Seu plano de estudos para o Técnico do Banco Central, com missões diárias e o Pino.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A1640",
+  "theme_color": "#0A1640",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
